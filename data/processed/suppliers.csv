@@ -1,0 +1,6 @@
+supplier_id,supplier_name,nominal_lead_time_days,reliability_class
+SUP_001,Apex Global Semiconductor & Computing,7,Tier-1 High Reliability
+SUP_002,Foxconn Precision Mobile Systems,5,Tier-1 High Reliability
+SUP_003,Samsung Display & Audio Component Direct,6,Tier-2 Reliable
+SUP_004,LG Electronics North America Logistics,14,Tier-2 Reliable
+SUP_005,Anker Technology Corp Global Distribution,3,Tier-1 High Reliability

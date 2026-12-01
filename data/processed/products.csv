@@ -1,0 +1,20 @@
+product_id,product_name,category_id,base_price,cost_price,popularity_class,demand_pattern_class,supplier_id
+ELEC_001,Macbook Pro Laptop,1,1700.0,1275.0,High,Trended,SUP_001
+ELEC_002,ThinkPad Laptop,1,999.99,719.99,Medium,Stable,SUP_001
+ELEC_003,iPhone,2,700.0,490.0,High,Seasonal,SUP_002
+ELEC_004,Google Phone,2,600.0,408.0,Medium,Stable,SUP_002
+ELEC_005,Vareebadd Phone,2,400.0,260.0,Low,Intermittent,SUP_002
+ELEC_006,27in 4K Gaming Monitor,3,389.99,265.19,Medium,Seasonal,SUP_003
+ELEC_007,34in Ultrawide Monitor,3,379.99,265.99,Medium,Stable,SUP_003
+ELEC_008,27in FHD Monitor,3,149.99,97.49,Medium,Stable,SUP_003
+ELEC_009,20in Monitor,3,109.99,68.19,Low,Stable,SUP_003
+ELEC_010,Flatscreen TV,3,300.0,195.0,Medium,Seasonal,SUP_004
+ELEC_011,Apple Airpods Headphones,4,150.0,97.5,High,Seasonal,SUP_002
+ELEC_012,Bose SoundSport Headphones,4,99.99,61.99,High,Stable,SUP_003
+ELEC_013,Wired Headphones,4,11.99,6.59,High,Stable,SUP_003
+ELEC_014,USB-C Charging Cable,5,11.95,4.78,High,High-Volume,SUP_005
+ELEC_015,Lightning Charging Cable,5,14.95,6.73,High,High-Volume,SUP_005
+ELEC_016,AAA Batteries (4-pack),5,2.99,1.35,High,High-Volume,SUP_005
+ELEC_017,AA Batteries (4-pack),5,3.84,1.73,High,High-Volume,SUP_005
+ELEC_018,LG Washing Machine,6,600.0,450.0,Low,Lumpy,SUP_004
+ELEC_019,LG Dryer,6,600.0,450.0,Low,Lumpy,SUP_004

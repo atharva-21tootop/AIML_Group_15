@@ -1,0 +1,201 @@
+customer_id,age_group,location,customer_segment
+CUST_1001,51+,"Atlanta, GA",Corporate
+CUST_1002,26-35,"Dallas, TX",Small Business
+CUST_1003,18-25,"New York, NY",Corporate
+CUST_1004,36-50,"Portland, OR",Consumer
+CUST_1005,36-50,"Boston, MA",Consumer
+CUST_1006,36-50,"San Francisco, CA",Corporate
+CUST_1007,36-50,"New York, NY",Consumer
+CUST_1008,26-35,"San Francisco, CA",Consumer
+CUST_1009,36-50,"Portland, OR",Consumer
+CUST_1010,18-25,"Dallas, TX",Small Business
+CUST_1011,18-25,"Dallas, TX",Corporate
+CUST_1012,18-25,"San Francisco, CA",Consumer
+CUST_1013,26-35,"Seattle, WA",Corporate
+CUST_1014,36-50,"Seattle, WA",Consumer
+CUST_1015,26-35,"Portland, OR",Corporate
+CUST_1016,18-25,"New York, NY",Consumer
+CUST_1017,36-50,"San Francisco, CA",Consumer
+CUST_1018,26-35,"Atlanta, GA",Corporate
+CUST_1019,18-25,"Los Angeles, CA",Corporate
+CUST_1020,36-50,"Seattle, WA",Consumer
+CUST_1021,36-50,"Los Angeles, CA",Small Business
+CUST_1022,26-35,"San Francisco, CA",Corporate
+CUST_1023,18-25,"Seattle, WA",Consumer
+CUST_1024,18-25,"Dallas, TX",Small Business
+CUST_1025,36-50,"New York, NY",Consumer
+CUST_1026,51+,"San Francisco, CA",Consumer
+CUST_1027,26-35,"San Francisco, CA",Corporate
+CUST_1028,26-35,"New York, NY",Corporate
+CUST_1029,26-35,"Atlanta, GA",Consumer
+CUST_1030,36-50,"Atlanta, GA",Consumer
+CUST_1031,36-50,"Portland, OR",Consumer
+CUST_1032,26-35,"Dallas, TX",Corporate
+CUST_1033,26-35,"Los Angeles, CA",Consumer
+CUST_1034,26-35,"Seattle, WA",Small Business
+CUST_1035,18-25,"Los Angeles, CA",Consumer
+CUST_1036,26-35,"New York, NY",Corporate
+CUST_1037,26-35,"San Francisco, CA",Consumer
+CUST_1038,18-25,"Los Angeles, CA",Consumer
+CUST_1039,26-35,"Dallas, TX",Consumer
+CUST_1040,26-35,"Atlanta, GA",Consumer
+CUST_1041,36-50,"Dallas, TX",Consumer
+CUST_1042,36-50,"Atlanta, GA",Corporate
+CUST_1043,18-25,"Atlanta, GA",Consumer
+CUST_1044,26-35,"Boston, MA",Consumer
+CUST_1045,26-35,"Atlanta, GA",Consumer
+CUST_1046,26-35,"New York, NY",Consumer
+CUST_1047,36-50,"Portland, OR",Consumer
+CUST_1048,18-25,"Boston, MA",Consumer
+CUST_1049,26-35,"New York, NY",Consumer
+CUST_1050,26-35,"Boston, MA",Consumer
+CUST_1051,36-50,"New York, NY",Consumer
+CUST_1052,36-50,"New York, NY",Consumer
+CUST_1053,26-35,"Los Angeles, CA",Consumer
+CUST_1054,18-25,"Los Angeles, CA",Consumer
+CUST_1055,26-35,"Boston, MA",Consumer
+CUST_1056,26-35,"San Francisco, CA",Corporate
+CUST_1057,26-35,"Boston, MA",Small Business
+CUST_1058,26-35,"San Francisco, CA",Small Business
+CUST_1059,36-50,"Dallas, TX",Consumer
+CUST_1060,26-35,"Los Angeles, CA",Small Business
+CUST_1061,18-25,"New York, NY",Consumer
+CUST_1062,26-35,"Portland, OR",Small Business
+CUST_1063,26-35,"Dallas, TX",Corporate
+CUST_1064,18-25,"Dallas, TX",Consumer
+CUST_1065,26-35,"San Francisco, CA",Consumer
+CUST_1066,26-35,"Dallas, TX",Consumer
+CUST_1067,36-50,"Atlanta, GA",Consumer
+CUST_1068,18-25,"Los Angeles, CA",Consumer
+CUST_1069,18-25,"Boston, MA",Consumer
+CUST_1070,18-25,"San Francisco, CA",Consumer
+CUST_1071,18-25,"Dallas, TX",Consumer
+CUST_1072,26-35,"Atlanta, GA",Consumer
+CUST_1073,26-35,"Dallas, TX",Consumer
+CUST_1074,26-35,"Portland, OR",Consumer
+CUST_1075,26-35,"Portland, OR",Consumer
+CUST_1076,26-35,"Atlanta, GA",Consumer
+CUST_1077,26-35,"Seattle, WA",Small Business
+CUST_1078,36-50,"Boston, MA",Consumer
+CUST_1079,26-35,"Los Angeles, CA",Consumer
+CUST_1080,51+,"Portland, OR",Small Business
+CUST_1081,26-35,"Dallas, TX",Small Business
+CUST_1082,36-50,"Portland, OR",Consumer
+CUST_1083,36-50,"Dallas, TX",Consumer
+CUST_1084,36-50,"Atlanta, GA",Consumer
+CUST_1085,51+,"Boston, MA",Consumer
+CUST_1086,26-35,"Boston, MA",Consumer
+CUST_1087,36-50,"Seattle, WA",Corporate
+CUST_1088,26-35,"New York, NY",Consumer
+CUST_1089,26-35,"New York, NY",Corporate
+CUST_1090,18-25,"Dallas, TX",Consumer
+CUST_1091,36-50,"Boston, MA",Consumer
+CUST_1092,18-25,"Atlanta, GA",Consumer
+CUST_1093,36-50,"Atlanta, GA",Corporate
+CUST_1094,26-35,"Dallas, TX",Consumer
+CUST_1095,26-35,"Seattle, WA",Consumer
+CUST_1096,51+,"Boston, MA",Corporate
+CUST_1097,18-25,"Portland, OR",Consumer
+CUST_1098,26-35,"Los Angeles, CA",Consumer
+CUST_1099,26-35,"New York, NY",Consumer
+CUST_1100,18-25,"Dallas, TX",Consumer
+CUST_1101,18-25,"Atlanta, GA",Consumer
+CUST_1102,26-35,"New York, NY",Consumer
+CUST_1103,36-50,"Boston, MA",Consumer
+CUST_1104,18-25,"Seattle, WA",Consumer
+CUST_1105,51+,"Dallas, TX",Corporate
+CUST_1106,26-35,"New York, NY",Corporate
+CUST_1107,18-25,"Dallas, TX",Consumer
+CUST_1108,36-50,"San Francisco, CA",Consumer
+CUST_1109,26-35,"Portland, OR",Consumer
+CUST_1110,18-25,"Dallas, TX",Consumer
+CUST_1111,26-35,"Los Angeles, CA",Consumer
+CUST_1112,18-25,"Atlanta, GA",Corporate
+CUST_1113,18-25,"Boston, MA",Consumer
+CUST_1114,51+,"Dallas, TX",Consumer
+CUST_1115,18-25,"New York, NY",Consumer
+CUST_1116,26-35,"Portland, OR",Corporate
+CUST_1117,36-50,"Boston, MA",Consumer
+CUST_1118,36-50,"Boston, MA",Consumer
+CUST_1119,26-35,"Atlanta, GA",Small Business
+CUST_1120,36-50,"Atlanta, GA",Consumer
+CUST_1121,18-25,"New York, NY",Consumer
+CUST_1122,26-35,"New York, NY",Consumer
+CUST_1123,36-50,"New York, NY",Corporate
+CUST_1124,26-35,"San Francisco, CA",Consumer
+CUST_1125,26-35,"New York, NY",Consumer
+CUST_1126,26-35,"New York, NY",Consumer
+CUST_1127,26-35,"Portland, OR",Consumer
+CUST_1128,36-50,"New York, NY",Consumer
+CUST_1129,36-50,"New York, NY",Consumer
+CUST_1130,26-35,"San Francisco, CA",Consumer
+CUST_1131,26-35,"New York, NY",Consumer
+CUST_1132,26-35,"Portland, OR",Consumer
+CUST_1133,18-25,"Seattle, WA",Consumer
+CUST_1134,18-25,"Seattle, WA",Consumer
+CUST_1135,36-50,"New York, NY",Corporate
+CUST_1136,18-25,"Seattle, WA",Consumer
+CUST_1137,51+,"Dallas, TX",Consumer
+CUST_1138,26-35,"New York, NY",Corporate
+CUST_1139,36-50,"Portland, OR",Corporate
+CUST_1140,51+,"Portland, OR",Consumer
+CUST_1141,26-35,"Los Angeles, CA",Corporate
+CUST_1142,26-35,"Dallas, TX",Corporate
+CUST_1143,36-50,"Dallas, TX",Consumer
+CUST_1144,18-25,"Atlanta, GA",Corporate
+CUST_1145,26-35,"Dallas, TX",Small Business
+CUST_1146,26-35,"San Francisco, CA",Small Business
+CUST_1147,36-50,"Atlanta, GA",Consumer
+CUST_1148,18-25,"Boston, MA",Consumer
+CUST_1149,26-35,"New York, NY",Consumer
+CUST_1150,26-35,"Portland, OR",Consumer
+CUST_1151,18-25,"Seattle, WA",Consumer
+CUST_1152,36-50,"San Francisco, CA",Small Business
+CUST_1153,18-25,"Dallas, TX",Consumer
+CUST_1154,18-25,"San Francisco, CA",Consumer
+CUST_1155,18-25,"Atlanta, GA",Corporate
+CUST_1156,18-25,"San Francisco, CA",Consumer
+CUST_1157,36-50,"Dallas, TX",Consumer
+CUST_1158,26-35,"Dallas, TX",Corporate
+CUST_1159,36-50,"Seattle, WA",Small Business
+CUST_1160,26-35,"Atlanta, GA",Consumer
+CUST_1161,26-35,"Seattle, WA",Corporate
+CUST_1162,26-35,"Atlanta, GA",Consumer
+CUST_1163,18-25,"Portland, OR",Corporate
+CUST_1164,26-35,"Seattle, WA",Consumer
+CUST_1165,26-35,"San Francisco, CA",Corporate
+CUST_1166,26-35,"Portland, OR",Consumer
+CUST_1167,18-25,"San Francisco, CA",Small Business
+CUST_1168,36-50,"Dallas, TX",Consumer
+CUST_1169,51+,"Boston, MA",Consumer
+CUST_1170,18-25,"New York, NY",Consumer
+CUST_1171,18-25,"Atlanta, GA",Consumer
+CUST_1172,26-35,"Atlanta, GA",Consumer
+CUST_1173,26-35,"Dallas, TX",Consumer
+CUST_1174,26-35,"Seattle, WA",Consumer
+CUST_1175,26-35,"Portland, OR",Consumer
+CUST_1176,51+,"Los Angeles, CA",Small Business
+CUST_1177,26-35,"Los Angeles, CA",Corporate
+CUST_1178,18-25,"Boston, MA",Consumer
+CUST_1179,26-35,"Seattle, WA",Small Business
+CUST_1180,51+,"Portland, OR",Corporate
+CUST_1181,26-35,"Boston, MA",Consumer
+CUST_1182,26-35,"New York, NY",Consumer
+CUST_1183,51+,"Los Angeles, CA",Consumer
+CUST_1184,26-35,"Dallas, TX",Corporate
+CUST_1185,51+,"Portland, OR",Consumer
+CUST_1186,18-25,"Dallas, TX",Consumer
+CUST_1187,36-50,"Portland, OR",Corporate
+CUST_1188,26-35,"Seattle, WA",Consumer
+CUST_1189,26-35,"San Francisco, CA",Consumer
+CUST_1190,36-50,"San Francisco, CA",Consumer
+CUST_1191,18-25,"Los Angeles, CA",Consumer
+CUST_1192,18-25,"Boston, MA",Small Business
+CUST_1193,26-35,"Boston, MA",Corporate
+CUST_1194,26-35,"Atlanta, GA",Consumer
+CUST_1195,26-35,"Atlanta, GA",Consumer
+CUST_1196,51+,"Portland, OR",Corporate
+CUST_1197,18-25,"Portland, OR",Consumer
+CUST_1198,26-35,"San Francisco, CA",Consumer
+CUST_1199,36-50,"Dallas, TX",Corporate
+CUST_1200,18-25,"Portland, OR",Small Business

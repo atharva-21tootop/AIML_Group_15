@@ -1,0 +1,6 @@
+promotion_id,promotion_name,discount_percentage,start_date,end_date
+PROMO_001,New Year Electronics Kickoff,0.1,2019-01-01,2019-01-10
+PROMO_002,Spring Tech Fest,0.15,2019-03-15,2019-03-25
+PROMO_003,Back to School Specials,0.12,2019-08-10,2019-08-25
+PROMO_004,Black Friday & Cyber Week,0.25,2019-11-25,2019-12-05
+PROMO_005,Holiday Electronics Gala,0.2,2019-12-15,2019-12-31
